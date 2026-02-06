@@ -1,2 +1,2 @@
 # aoc26
-Advent of Code 2026 in Julia
+Advent of Code 2025 in Julia
